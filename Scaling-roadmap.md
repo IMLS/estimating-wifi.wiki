@@ -15,6 +15,8 @@ The journey of wifi estimation begins with our sensors. Sensors need to be able 
 
 We might consider a minute-by-minute live estimate of devices nearby, thus transforming our heartbeat from a simple "I'm here!" to a "I'm here, and I have friends!"
 
+In the previous phase, we assumed all sensors were Raspberry Pis. In this scaling phase, we have introduced a second platform: Windows-based "circ desk" machines. While this does not change the operational requirements (they still need to track and communicate estimates of wifi usage), it does add complexity to both the sensor development and sensor deployment.
+
 ## Data collection server
 
 Estimation data needs a home. Sensors using our server should be able to:
