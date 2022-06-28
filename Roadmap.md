@@ -22,12 +22,12 @@ _____
 
 ## Pi-based estimation sensors
 
-- [] Report their operational status to a server on a regular basis (e.g. once every 5 minutes).
-- [] Listen for nearby devices in the 2.4GHz and 5GHz band.
-- [] Track how long a given device is nearby.
-- [] Communicate (anonymous) duration data at the end of the day.
-- [] Stay up-to-date with critical system updates.
-- [] Prevent all access from outside devices (the sensor is a "black hole")
+- [ ] Report their operational status to a server on a regular basis (e.g. once every 5 minutes).
+- [ ] Listen for nearby devices in the 2.4GHz and 5GHz band.
+- [ ] Track how long a given device is nearby.
+- [ ] Communicate (anonymous) duration data at the end of the day.
+- [ ] Stay up-to-date with critical system updates.
+- [ ] Prevent all access from outside devices (the sensor is a "black hole")
 
 ## Windows-based estimation sensors
 
