@@ -4,6 +4,7 @@ This project is born of a collaboration between [10x](https://10x.gsa.gov) (a Fe
 
 This work is a part of that puzzle. In particular, we are focused on privacy-preserving, low-cost, open-source ways of estimating how many people leverage networked resources in libraries.
 
+* [A good faith MOU](goodfaithmou)
 * [As a team, how we work.](asateam)
 * [Scaling phase vision](scalingvision)
 * [Scaling roadmap](scalingroadmap)
