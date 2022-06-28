@@ -14,3 +14,24 @@ This is a living and aspirational document. It does not need to be perfect. We w
 * **Documentation**. Our work should be documented. More specifically, we should 1) try and document the rationale for important design decisions (without which, we might “roll back” a decision that was made for good reason), 2) document work products (so that others can pick them up and continue the work), and 3) document reflections (so that we can communicate what and why about our work led to success or failure). 
 * **Be bold**. In open, collaborative work, being bold means many things. It might mean not asking permission, especially when using tools where changes can easily be rolled back. With regards to our thinking, it means avoiding mental locks, like believing we have to do things that are logical, or that we have to come up with the right answer. While it is true that we have milestones to achieve, part of good agile practice is also knowing how and when to pivot, and that occasionally requires us to be bold. The appendix provides a bit more context for what it might mean to “be bold.”
 
+______
+
+*A Whack on the Side of the Head*
+
+Roger von Oech wrote the book A Whack on the Side of the Head. It’s a fun book. A light read.
+
+At the core of this (small) book are ten mental locks that we tend to constrain ourselves with. “Is that the right answer?” “Are we following the rules?” “Can we be practical for a moment?”
+
+These phrases have their time and place. But, we also want to question them as part of our 10x-funded entrepreneurial work, and make sure that we’re challenging ourselves to deliver the best value to our partners (IMLS, SDCs, and library systems/librarians) and the people. We do this by balancing well-established practices with a willingness to make mistakes and try things that are new (to us, or to everyone).
+
+1. The Right Answer
+1. That's Not Logical
+1. Follow the Rules
+1. Be Practical
+1. Play Is Frivolous
+1. That's Not My Area
+1. Don't Be Foolish
+1. Avoid Ambiguity
+1. To Err Is Wrong
+1. I'm Not Creative
+
