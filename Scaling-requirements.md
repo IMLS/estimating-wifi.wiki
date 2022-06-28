@@ -39,7 +39,7 @@ Sensor networks don't just grow on trees! We need infrastructure for deployment,
 A State, region, or library IT director should be able to:
 
 1. Prepare many (5-500) &mu;SD card images for Raspberry Pis using a single command.
-1. Write images to &muSD cards using a single command.
+1. Write images to &mu;SD cards using a single command.
 1. Deploy server infrastructure.
 
 Although not strictly deployment, infrastructure wants for care and feeding. Managers of a network should be able to:
