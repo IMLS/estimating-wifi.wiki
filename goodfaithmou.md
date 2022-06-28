@@ -1,4 +1,4 @@
-# A good faith MOU
+## A good faith MOU
 
 A memorandum of understanding (MOU) is a contract. A soured relationship is not helped by the existence of a contract. By the time it is “needed,” an MOU is a hammer  applied too late in the context of growing and nurturing a team. 
 The writing of a MOU can be extremely valuable. Writing the MOU lets the team spell out what they think is important in relationships. It lets individuals say what they need to be successful and whole in their work. It is an exercise in trust building and empathetic understanding of others. As a non-contractual document, we could call this a good faith MOU. It is a social contract, to be upheld by everyone on a team in all their work.
@@ -16,9 +16,9 @@ This is a living and aspirational document. It does not need to be perfect. We w
 
 ______
 
-*A Whack on the Side of the Head*
+## A Whack on the Side of the Head
 
-Roger von Oech wrote the book A Whack on the Side of the Head. It’s a fun book. A light read.
+Roger von Oech wrote the book *A Whack on the Side of the Head*. It’s a fun book. A light read.
 
 At the core of this (small) book are ten mental locks that we tend to constrain ourselves with. “Is that the right answer?” “Are we following the rules?” “Can we be practical for a moment?”
 
