@@ -7,4 +7,4 @@ This work is a part of that puzzle. In particular, we are focused on privacy-pre
 * [A good faith MOU](Good-faith-MOU)
 * [As a team, how we work.](asateam)
 * [Vision for scaling phase](Vision-for-scaling-phase)
-* [Scaling roadmap](Scaling-roadmap)
+* [Scaling requirements](Scaling-requirements)
