@@ -69,3 +69,62 @@ Note that our `session-counter.ini` file has us set to `DBG` mode, so we are get
 make test
 ```
 
+## Running the sensor code
+
+It is possible to run the sensor code on a Linux workstation along side the backend. That is, you can run the backend containers on your desktop, and run the sensor code on the same workstation. There are two ways: with a compatible wifi adapter, or by faking the data.
+
+### Running with fake data
+
+When run in this way, the sensor code generates *fake* data for sending to the backend. 
+
+In the directory `imls-wifi-sensor`, you need to create a file called `session-counter.ini`. We are currently using the following config file for testing:
+
+```
+[api]
+host=localhost
+scheme=http
+port=3000
+login_uri=/rpc/login
+heartbeat_uri=/rpc/beat_the_heart
+presences_uri=/rpc/update_presence
+
+[config]
+maximum_minutes=600
+minimum_minutes=2
+device_memory=7200
+
+[cron]
+reset=*/10 * * * *
+heartbeat=*/1 * * * *
+data_collection_cron=*/1 * * * *
+
+[device]
+api_key=hello-goodbye
+fscs_id=KY0069-002
+tag=anything
+
+[ip]
+path=/usr/sbin/ip
+
+[iw]
+path=/usr/sbin/iw
+
+[log]
+level=DEBUG
+loggers=local:stderr,local:tmp
+
+[lshw]
+path=/usr/bin/lshw
+
+[mode]
+run=dev
+
+[wireshark]
+duration=45
+path=/usr/bin/tshark
+fakeshark_min_found=50
+fakeshark_max_found=200
+fakeshark_num_macs=30
+```
+
+
