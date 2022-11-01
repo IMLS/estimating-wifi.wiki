@@ -11,6 +11,7 @@ You will need to install a number of packages before you begin, both for develop
 ```
 sudo apt-get install -y \
     build-essential \
+    git \ 
     iw \
     python3
 ```
@@ -21,3 +22,12 @@ To work on the backend, you will need to install Docker and Golang. We refer you
 
 * [Installing docker](https://docs.docker.com/engine/install/ubuntu/)
 * [Installing golang](https://go.dev/doc/install)
+
+### Software
+
+You will now need to get the source for the project.
+
+```
+git clone https://github.com/IMLS/estimating-wifi
+```
+
