@@ -61,6 +61,8 @@ USER@machine:~/git/estimating-wifi/imls-wifi-sensor$ sudo /home/USER/go/bin/wifi
 8:50AM INF obtained field result=wlx9cfed6ff48b3
 ```
 
+Note that our `session-counter.ini` file has us set to `DBG` mode, so we are getting a lot of extra information when we run.
+
 ## Testing the code
 
 ```
