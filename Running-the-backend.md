@@ -114,4 +114,4 @@ It is beyond these docs to help you use DBeaver; if you are familiar with databa
 
 You have now stood up the API and data storage backend. This does not include either the web-based frontend for browsing the data or the code that estimates wifi device presence. So, you're only part way there if you're looking to stand up the entire system on a dev machine.
 
-Take a break! Read a few more pages of a favorite book (one of us are huge N.K. Jemisin fans) before you continue.
+Take a break! Read a few more pages of a favorite book (one of us are huge [N.K. Jemisin](https://nkjemisin.com/) fans) before you continue.
