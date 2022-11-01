@@ -51,14 +51,14 @@ USER@machine:~/git/estimating-wifi/imls-wifi-sensor$ sudo /home/USER/go/bin/wifi
 8:50AM DBG looking at field key=product value="802.11 n WLAN"
 8:50AM DBG looking at field key=description value="Wireless interface"
 8:50AM DBG looking at field key=vendor value=Ralink
-8:50AM DBG looking at field key="logical name" value=wlx9cefd5fa48b4
-8:50AM DBG looking at field key=serial value=9c:ef:d5:fa:48:b4
+8:50AM DBG looking at field key="logical name" value=wlx9cfed6ff48b3
+8:50AM DBG looking at field key=serial value=9c:fe:d6:ff:48:b3
 8:50AM DBG looking at field key="physical id" value=1
 8:50AM DBG looking at field key=version value=1.01
 8:50AM DBG looking at field key=capabilities value="usb-2.00 ethernet physical wireless"
 8:50AM DBG looking at field key="bus info" value=usb@1:1
 8:50AM DBG searching one field field=vendor query=ralink
-8:50AM INF obtained field result=wlx9cefd5fa48b4
+8:50AM INF obtained field result=wlx9cfed6ff48b3
 ```
 
 ## Testing the code
