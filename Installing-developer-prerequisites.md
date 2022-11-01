@@ -13,7 +13,8 @@ sudo apt-get install -y \
     build-essential \
     git \ 
     iw \
-    python3
+    python3 \
+    tshark
 ```
 
 ### Languages and tools
