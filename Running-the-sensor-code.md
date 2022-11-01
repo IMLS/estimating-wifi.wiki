@@ -17,3 +17,53 @@ So, similarly, the wifi estimator monitors the world around it; depending on whe
 make check
 ```
 
+If all goes well, you should be able to make the sensor (`linux-session-counter`) and the app that looks for compatible adapters (`wifi-hardware-search-cli`). 
+
+```
+make all
+```
+
+This will install compiled binaries into `~/go/bin`. As part of your setup, you may have added `/home/$USER/go/bin` to your shell's search path. If you did, you should be able to run these to see that everything worked.
+
+```
+linux-session-counter version
+```
+
+will print the current version of the session counter, and 
+
+```
+wifi-hardware-search-cli 
+```
+
+will run the wifi hardware search. It will fail, because it *must* be run as root. (It was developed for execution on a Raspberry Pi, where the entire device is given over to being a sensor.) You can safely run it as root on a Debian-based/Ubuntu-based system... it runs `lsusb` to search for compatible wifi adapters. However, as with all software, you run it as root (i.e. `sudo`) at your own risk.
+
+```
+sudo wifi-hardware-search-cli
+```
+
+A successful run will look like:
+
+```
+USER@machine:~/git/estimating-wifi/imls-wifi-sensor$ sudo /home/USER/go/bin/wifi-hardware-search-cli 
+8:50AM INF using configuration: session-counter.ini
+8:50AM DBG --------
+8:50AM DBG looking at field key=configuration value="broadcast=yes driver=rt2800usb driverversion=5.15.0-52-generic firmware=N/A link=no maxpower=450mA multicast=yes speed=480Mbit/s wireless=IEEE 802.11"
+8:50AM DBG looking at field key=product value="802.11 n WLAN"
+8:50AM DBG looking at field key=description value="Wireless interface"
+8:50AM DBG looking at field key=vendor value=Ralink
+8:50AM DBG looking at field key="logical name" value=wlx9cefd5fa48b4
+8:50AM DBG looking at field key=serial value=9c:ef:d5:fa:48:b4
+8:50AM DBG looking at field key="physical id" value=1
+8:50AM DBG looking at field key=version value=1.01
+8:50AM DBG looking at field key=capabilities value="usb-2.00 ethernet physical wireless"
+8:50AM DBG looking at field key="bus info" value=usb@1:1
+8:50AM DBG searching one field field=vendor query=ralink
+8:50AM INF obtained field result=wlx9cefd5fa48b4
+```
+
+## Testing the code
+
+```
+make test
+```
+
