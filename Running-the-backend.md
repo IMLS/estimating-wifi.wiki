@@ -31,7 +31,7 @@ To run our stack, you must have a `.env` file in the same directory as the `dock
 Create `imls-backend/.env` using a text editor of your choice, and set values for each of the following variables. You can, if you want, copy-paste the values below directly into the file, and things should "just work."
 
 ```
-POSTGRES_JWT_SECRET="EmpowerMuseumsLibrariesGrantmakingResearchPolicyDevelopment"
+PGRST_JWT_SECRET="EmpowerMuseumsLibrariesGrantmakingResearchPolicyDevelopment"
 POSTGRES_USER="postgres"
 POSTGRES_PASSWORD="imlsimlsimls"
 POSTGRES_DB="imls"
