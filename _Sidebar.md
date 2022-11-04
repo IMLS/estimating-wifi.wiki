@@ -4,4 +4,5 @@
     * [The Data](The-data)
 * Getting Involved
     * [Collecting data](Collecting-data)
+    * [Analyzing data](Analyzing-data)
     * [Contributing](Contributing)
