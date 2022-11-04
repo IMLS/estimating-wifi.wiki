@@ -26,6 +26,22 @@ If I measure my freezing cold water today, and the thermometer reads 3... that's
 
 For my thermometer to be useful, I need to be able to put it in the freezing water bath, and *every day* I need to get a 0. That would mean it was accurate and precise. 
 
+### Is it a "temperature sensor" or a "temperature estimator"?
+
+Let's say I stick my highly accurate, precise thermometer to the wall in my living room. It tells me it is 72 degrees.
+
+Is it... 72 degrees in the bathroom?
+
+Is it... 72 degrees in my bedroom upstairs?
+
+Is it... 72 degrees in the basement?
+
+The answer to all of those questions is "I don't know." The problem with temperature is that it is essentially a *point measurement*; the thermometer is telling me the temperature *in just one place*. I would need many thermometers in each room, and measurements from multiple rooms, to have a comprehensive picture of what the temperature was everywhere in my house. 
+
+This is important to note, because we're accustomed to thinking about sensing the environment in an absolute way. "The thermometer says it is 72 degrees" is a *fact*. For every-day purposes, it is enough to know whether or not we should put on a sweater. But, if we're interested in understanding the thermal environment of the home... a single temperature sensor is not enough. The single sensor is an *estimator* in terms of the overall temperature in the house.
+
+We highlight this, because *estimating the number of wifi devices in a library* is a similar problem. 
+
 ## What is radio?
 
 Get in your car and turn on [National Public Radio](https://npr.org). That's radio.
