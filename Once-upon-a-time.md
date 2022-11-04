@@ -26,6 +26,6 @@ We're experimenting.
 
 First, we collaborated with 20 libraries, who tried things out. They helped us see what is possible.
 
-Now (Q4 2022), with IMLS, we're working with the state of Georgia to roll more devices out to more libraries. This will let us test a number of hypotheses about the data itself, and verify that our tools can scale to several hundred libraries. T
+Now (Q4 2022), with IMLS, we're working with the state of Georgia to roll more devices out to more libraries. This will let us test a number of hypotheses about the data itself, and verify that our tools can scale to several hundred libraries.
 
 Our goal is to see at least 25% of libraries in 25 states working together to collect this data, share their understandings, and (in doing so) inform next steps in conversations about what the data means and how we should go forward. We are ready to begin lining up participants for this next phase, and start bringing additional partners on in Q2 2023.
