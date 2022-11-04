@@ -2,7 +2,7 @@
 
 This is a story about storytellers. Our story begins with librarians realizing that they did not have the data they needed to tell good stories about how patrons were using digital resources. This was frustrating before, but it became worse when the pandemic hit: **without data, it's hard to show the impact of libraries on their communities**. 
 
-So, some technologists (part of [10x](https://10x.gsa.gov), a Federal idea accelerator in the [General Services Administration](https://gsa.gov)), researchers (at the [Institute of Museum and Library Services](https://imls.gov), and librarians across the country started working together to solve this problem. They wanted the solution to be affordable (so it would be within the budget of even the smallest of libraries to take part), open (so the people would own the work), and scalable (so it could serve every library in the nation). 
+So, some technologists (part of [10x](https://10x.gsa.gov), a Federal idea accelerator in the [General Services Administration](https://gsa.gov)), researchers (at the [Institute of Museum and Library Services](https://imls.gov)), and librarians across the country started working together to solve this problem. They wanted the solution to be affordable (so it would be within the budget of even the smallest of libraries to take part), open (so the people would own the work), and scalable (so it could serve every library in the nation). 
 
 This is the story of the challenge we have tackled, the solution we've developed, and (ultimately) how you can join us in this work. 
 
