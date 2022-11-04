@@ -40,7 +40,7 @@ And, remember: you can drive around, and you still can listen to NPR, because NP
 
 Wifi is NPR for computers. A phone that is browsing the web on wifi is both transmitting (when it asks for a web page, or a funny cat video) and receiving (when the funny cat picture appears on the screen). 
 
-Those wifi signals are not straight lines. Your phone, when it asks for a funny cat picture, is *broadcasting* that request. When the video is sent back, the wifi access point is *broadcasting* the data for that image. The only reason everyone around you does not get the same cat video is because there's a lot of very complex encryption and routing happening that we're not going to talk about.
+Those wifi signals are not straight lines. Your phone, when it asks for a funny cat picture, is *broadcasting* that request. When the video is sent back, the wifi access point is *broadcasting* the data for that video. The only reason everyone around you does not get the same cat video is because there's a lot of very complex encryption and routing happening that we're not going to talk about.
 
 What we are going to talk about is the fact that every wifi device is, generally speaking, constantly broadcasting a "hello" to the world around it. This is because your phone is trying to find a way to connect to the internet... probably because your phone thinks the cat videos are funny, too. (Your phone doesn't think. That was just humor.)
 
