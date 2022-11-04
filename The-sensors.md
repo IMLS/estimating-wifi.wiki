@@ -1,4 +1,4 @@
-We have built a "wifi sensor." Like all sensors, it's actually **more complex** and **less useful** than you'd think.
+We have built a "wifi sensor." Like all sensors, it's actually **more complex** and **less useful** than you'd think. We'll start by talking about what a **sensor** is, and then use that to help describe a **wifi sensor** or, as we like to say, **wifi estimator**.
 
 ## What is a sensor?
 
